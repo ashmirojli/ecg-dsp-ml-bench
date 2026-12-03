@@ -128,7 +128,8 @@ stage2_sqi:
 
 stage3_nn:
   target_sigma_ms: 30.0
-  peak_threshold: 0.35
+  pos_weight: 1.5
+  peak_threshold: 0.45
   min_peak_distance_ms: 200.0
   tcn:
     channels: [32, 32, 32, 32, 32]
@@ -140,7 +141,7 @@ stage3_nn:
     kernel_size: 7
     dropout: 0.1
   training:
-    batch_size: 32
+    batch_size: 64
     epochs: 15
     lr: 1.0e-3
     weight_decay: 1.0e-4

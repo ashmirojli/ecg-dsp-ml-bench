@@ -302,13 +302,13 @@ def main() -> int:
     md_lines.extend([
         "",
         "## Test Metrics on Subject `114`",
-        "| System | SNR (dB) | F1 @50ms | F1 @75ms | HR MAE (BPM) | RR MAE (ms) |",
-        "|---|---:|---:|---:|---:|---:|",
+        "| System | SNR (dB) | F1 @50ms | Prec @50ms | Rec @50ms | F1 @75ms | HR MAE (BPM) | RR MAE (ms) |",
+        "|---|---:|---:|---:|---:|---:|---:|---:|",
     ])
     for r in rows:
         md_lines.append(
-            f"| `{r['system']}` | {r['snr_db']:.0f} | {r['f1_50ms']:.4f} | {r['f1_75ms']:.4f} | "
-            f"{r['hr_mae_bpm']:.2f} | {r['rr_mae_ms']:.1f} |"
+            f"| `{r['system']}` | {r['snr_db']:.0f} | {r['f1_50ms']:.4f} | {r['precision_50ms']:.4f} | "
+            f"{r['recall_50ms']:.4f} | {r['f1_75ms']:.4f} | {r['hr_mae_bpm']:.2f} | {r['rr_mae_ms']:.1f} |"
         )
 
     (args.out_dir / "vertical_slice_summary.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8")

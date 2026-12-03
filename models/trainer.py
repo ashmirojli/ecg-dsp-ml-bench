@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+import sys
 import time
 from typing import Any
 
@@ -96,9 +97,9 @@ def train_beat_model(
     device_arg: str = "auto",
     seed: int | None = None,
     epochs_override: int | None = None,
-    pos_weight_val: float = 4.0,
+    pos_weight_val: float | None = None,
 ) -> TrainResult:
-    """Train a CausalTCN or CausalCNNBaseline on windowed streams."""
+    """Train a CausalTCN or CausalCNNBaseline on windowed streams (with AMP on CUDA)."""
     use_seed = int(cfg["seed"] if seed is None else seed)
     torch.manual_seed(use_seed)
     np.random.seed(use_seed)
@@ -116,19 +117,28 @@ def train_beat_model(
     lr = float(tr_cfg["lr"])
     wd = float(tr_cfg["weight_decay"])
     patience = int(tr_cfg["early_stopping_patience"])
+    pw = float(cfg["stage3_nn"].get("pos_weight", 1.5) if pos_weight_val is None else pos_weight_val)
 
-    use_pin = device.type == "cuda"
-    train_loader = DataLoader(train_ds, batch_size=batch_size, shuffle=True, drop_last=False, pin_memory=use_pin)
+    use_cuda = device.type == "cuda"
+    n_workers = 2 if (use_cuda and sys.platform != "win32") else 0
+    train_loader = DataLoader(
+        train_ds, batch_size=batch_size, shuffle=True, drop_last=False,
+        pin_memory=use_cuda, num_workers=n_workers,
+    )
     val_loader = None
     if val_streams:
         val_ds = WindowedECGDataset(val_streams, win_samples, stride_samples, warmup_samples)
         if len(val_ds) > 0:
-            val_loader = DataLoader(val_ds, batch_size=batch_size, shuffle=False, drop_last=False, pin_memory=use_pin)
+            val_loader = DataLoader(
+                val_ds, batch_size=batch_size, shuffle=False, drop_last=False,
+                pin_memory=use_cuda, num_workers=n_workers,
+            )
 
     model = build_stage3_model(arch, in_channels, cfg).to(device)
-    criterion = nn.BCEWithLogitsLoss(pos_weight=torch.tensor([pos_weight_val], device=device))
+    criterion = nn.BCEWithLogitsLoss(pos_weight=torch.tensor([pw], device=device))
     optimizer = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=wd)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=max(epochs, 1))
+    scaler = torch.amp.GradScaler("cuda", enabled=use_cuda)
 
     best_loss = float("inf")
     best_state: dict[str, torch.Tensor] | None = None
@@ -143,14 +153,17 @@ def train_beat_model(
         train_loss_sum = 0.0
         n_batches = 0
         for xb, yb in train_loader:
-            xb = xb.to(device, non_blocking=use_pin)
-            yb = yb.to(device, non_blocking=use_pin)
+            xb = xb.to(device, non_blocking=use_cuda)
+            yb = yb.to(device, non_blocking=use_cuda)
             optimizer.zero_grad(set_to_none=True)
-            logits = model(xb)
-            loss = criterion(logits, yb)
-            loss.backward()
+            with torch.amp.autocast("cuda", enabled=use_cuda):
+                logits = model(xb)
+                loss = criterion(logits, yb)
+            scaler.scale(loss).backward()
+            scaler.unscale_(optimizer)
             torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=5.0)
-            optimizer.step()
+            scaler.step(optimizer)
+            scaler.update()
             train_loss_sum += float(loss.item())
             n_batches += 1
         scheduler.step()
@@ -162,9 +175,10 @@ def train_beat_model(
             v_batches = 0
             with torch.no_grad():
                 for xb, yb in val_loader:
-                    xb = xb.to(device, non_blocking=use_pin)
-                    yb = yb.to(device, non_blocking=use_pin)
-                    val_loss_sum += float(criterion(model(xb), yb).item())
+                    xb = xb.to(device, non_blocking=use_cuda)
+                    yb = yb.to(device, non_blocking=use_cuda)
+                    with torch.amp.autocast("cuda", enabled=use_cuda):
+                        val_loss_sum += float(criterion(model(xb), yb).item())
                     v_batches += 1
             metric_loss = val_loss_sum / max(v_batches, 1)
         else:
