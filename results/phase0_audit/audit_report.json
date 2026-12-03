@@ -1,0 +1,1614 @@
+{
+  "mitdb_summary": {
+    "total_records": 48,
+    "paced_excluded": [
+      "102",
+      "104",
+      "107",
+      "217"
+    ],
+    "non_paced_records": 44,
+    "unique_subjects_non_paced": 43,
+    "missing_mlii_in_non_paced": [],
+    "channel_layouts": {
+      "MLII | V5": 2,
+      "MLII | V1": 40,
+      "V5 | V2": 2,
+      "MLII | V2": 2,
+      "V5 | MLII": 1,
+      "MLII | V4": 1
+    },
+    "swapped_mlii_non_paced": [
+      "114"
+    ],
+    "all_atr_symbols_48": {
+      "N": 75052,
+      "L": 8075,
+      "R": 7259,
+      "V": 7130,
+      "/": 7028,
+      "A": 2546,
+      "+": 1291,
+      "f": 982,
+      "F": 803,
+      "~": 616,
+      "!": 472,
+      "\"": 437,
+      "j": 229,
+      "x": 193,
+      "a": 150,
+      "|": 132,
+      "E": 106,
+      "J": 83,
+      "Q": 33,
+      "e": 16,
+      "[": 6,
+      "]": 6,
+      "S": 2
+    },
+    "non_paced_atr_symbols_44": {
+      "N": 74546,
+      "L": 8075,
+      "R": 7259,
+      "V": 6903,
+      "A": 2546,
+      "+": 1173,
+      "F": 803,
+      "~": 573,
+      "!": 472,
+      "\"": 437,
+      "j": 229,
+      "x": 193,
+      "a": 150,
+      "|": 131,
+      "E": 106,
+      "J": 83,
+      "e": 16,
+      "Q": 15,
+      "[": 6,
+      "]": 6,
+      "S": 2
+    }
+  },
+  "mitdb_records": [
+    {
+      "record_id": "100",
+      "subject_group": "100",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V5"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.3063,
+        "std_mv": 0.1932,
+        "ac_rms_gt05hz_mv": 0.18687,
+        "min_mv": -2.715,
+        "max_mv": 1.435
+      },
+      "n_annotations": 2274,
+      "symbol_counts": {
+        "+": 1,
+        "A": 33,
+        "N": 2239,
+        "V": 1
+      }
+    },
+    {
+      "record_id": "101",
+      "subject_group": "101",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.28422,
+        "std_mv": 0.26116,
+        "ac_rms_gt05hz_mv": 0.22855,
+        "min_mv": -3.175,
+        "max_mv": 2.42
+      },
+      "n_annotations": 1874,
+      "symbol_counts": {
+        "+": 1,
+        "A": 3,
+        "N": 1860,
+        "Q": 2,
+        "|": 4,
+        "~": 4
+      }
+    },
+    {
+      "record_id": "102",
+      "subject_group": "102",
+      "is_paced_excluded": true,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "V5",
+        "V2"
+      ],
+      "mlii_idx": null,
+      "mlii_stats": {},
+      "n_annotations": 2192,
+      "symbol_counts": {
+        "+": 5,
+        "/": 2028,
+        "N": 99,
+        "V": 4,
+        "f": 56
+      }
+    },
+    {
+      "record_id": "103",
+      "subject_group": "103",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V2"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.23143,
+        "std_mv": 0.32184,
+        "ac_rms_gt05hz_mv": 0.29981,
+        "min_mv": -2.61,
+        "max_mv": 3.125
+      },
+      "n_annotations": 2091,
+      "symbol_counts": {
+        "+": 1,
+        "A": 2,
+        "N": 2082,
+        "~": 6
+      }
+    },
+    {
+      "record_id": "104",
+      "subject_group": "104",
+      "is_paced_excluded": true,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "V5",
+        "V2"
+      ],
+      "mlii_idx": null,
+      "mlii_stats": {},
+      "n_annotations": 2311,
+      "symbol_counts": {
+        "+": 45,
+        "/": 1380,
+        "N": 163,
+        "Q": 18,
+        "V": 2,
+        "f": 666,
+        "~": 37
+      }
+    },
+    {
+      "record_id": "105",
+      "subject_group": "105",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.22515,
+        "std_mv": 0.40508,
+        "ac_rms_gt05hz_mv": 0.361,
+        "min_mv": -3.715,
+        "max_mv": 3.0
+      },
+      "n_annotations": 2691,
+      "symbol_counts": {
+        "+": 1,
+        "N": 2526,
+        "Q": 5,
+        "V": 41,
+        "|": 30,
+        "~": 88
+      }
+    },
+    {
+      "record_id": "106",
+      "subject_group": "106",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.17783,
+        "std_mv": 0.36806,
+        "ac_rms_gt05hz_mv": 0.34918,
+        "min_mv": -2.065,
+        "max_mv": 2.57
+      },
+      "n_annotations": 2098,
+      "symbol_counts": {
+        "+": 41,
+        "N": 1507,
+        "V": 520,
+        "~": 30
+      }
+    },
+    {
+      "record_id": "107",
+      "subject_group": "107",
+      "is_paced_excluded": true,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.23264,
+        "std_mv": 0.85803,
+        "ac_rms_gt05hz_mv": 0.81729,
+        "min_mv": -3.315,
+        "max_mv": 3.465
+      },
+      "n_annotations": 2140,
+      "symbol_counts": {
+        "+": 1,
+        "/": 2078,
+        "V": 59,
+        "~": 2
+      }
+    },
+    {
+      "record_id": "108",
+      "subject_group": "108",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.22868,
+        "std_mv": 0.3008,
+        "ac_rms_gt05hz_mv": 0.17329,
+        "min_mv": -3.035,
+        "max_mv": 2.365
+      },
+      "n_annotations": 1824,
+      "symbol_counts": {
+        "+": 1,
+        "A": 4,
+        "F": 2,
+        "N": 1739,
+        "V": 17,
+        "j": 1,
+        "x": 11,
+        "|": 8,
+        "~": 41
+      }
+    },
+    {
+      "record_id": "109",
+      "subject_group": "109",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.23033,
+        "std_mv": 0.49921,
+        "ac_rms_gt05hz_mv": 0.49044,
+        "min_mv": -3.195,
+        "max_mv": 3.13
+      },
+      "n_annotations": 2535,
+      "symbol_counts": {
+        "+": 1,
+        "F": 2,
+        "L": 2492,
+        "V": 38,
+        "~": 2
+      }
+    },
+    {
+      "record_id": "111",
+      "subject_group": "111",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.16381,
+        "std_mv": 0.25703,
+        "ac_rms_gt05hz_mv": 0.18921,
+        "min_mv": -2.82,
+        "max_mv": 2.375
+      },
+      "n_annotations": 2133,
+      "symbol_counts": {
+        "+": 1,
+        "L": 2123,
+        "V": 1,
+        "~": 8
+      }
+    },
+    {
+      "record_id": "112",
+      "subject_group": "112",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.8224,
+        "std_mv": 0.22355,
+        "ac_rms_gt05hz_mv": 0.18323,
+        "min_mv": -2.635,
+        "max_mv": 0.82
+      },
+      "n_annotations": 2550,
+      "symbol_counts": {
+        "+": 1,
+        "A": 2,
+        "N": 2537,
+        "~": 10
+      }
+    },
+    {
+      "record_id": "113",
+      "subject_group": "113",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.15514,
+        "std_mv": 0.4126,
+        "ac_rms_gt05hz_mv": 0.37929,
+        "min_mv": -1.225,
+        "max_mv": 2.55
+      },
+      "n_annotations": 1796,
+      "symbol_counts": {
+        "+": 1,
+        "N": 1789,
+        "a": 6
+      }
+    },
+    {
+      "record_id": "114",
+      "subject_group": "114",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "V5",
+        "MLII"
+      ],
+      "mlii_idx": 1,
+      "mlii_stats": {
+        "mean_mv": 0.06884,
+        "std_mv": 0.37545,
+        "ac_rms_gt05hz_mv": 0.34679,
+        "min_mv": -2.505,
+        "max_mv": 3.77
+      },
+      "n_annotations": 1890,
+      "symbol_counts": {
+        "+": 3,
+        "A": 10,
+        "F": 4,
+        "J": 2,
+        "N": 1820,
+        "V": 43,
+        "|": 1,
+        "~": 7
+      }
+    },
+    {
+      "record_id": "115",
+      "subject_group": "115",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.48811,
+        "std_mv": 0.36343,
+        "ac_rms_gt05hz_mv": 0.30807,
+        "min_mv": -2.885,
+        "max_mv": 2.41
+      },
+      "n_annotations": 1962,
+      "symbol_counts": {
+        "+": 1,
+        "N": 1953,
+        "|": 6,
+        "~": 2
+      }
+    },
+    {
+      "record_id": "116",
+      "subject_group": "116",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.93631,
+        "std_mv": 0.66411,
+        "ac_rms_gt05hz_mv": 0.53959,
+        "min_mv": -5.12,
+        "max_mv": 5.115
+      },
+      "n_annotations": 2421,
+      "symbol_counts": {
+        "+": 1,
+        "A": 1,
+        "N": 2302,
+        "V": 109,
+        "~": 8
+      }
+    },
+    {
+      "record_id": "117",
+      "subject_group": "117",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V2"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.85185,
+        "std_mv": 0.23895,
+        "ac_rms_gt05hz_mv": 0.1953,
+        "min_mv": -3.015,
+        "max_mv": 0.71
+      },
+      "n_annotations": 1539,
+      "symbol_counts": {
+        "+": 1,
+        "A": 1,
+        "N": 1534,
+        "~": 3
+      }
+    },
+    {
+      "record_id": "118",
+      "subject_group": "118",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.85808,
+        "std_mv": 0.42804,
+        "ac_rms_gt05hz_mv": 0.39553,
+        "min_mv": -3.09,
+        "max_mv": 2.395
+      },
+      "n_annotations": 2301,
+      "symbol_counts": {
+        "+": 1,
+        "A": 96,
+        "R": 2166,
+        "V": 16,
+        "x": 10,
+        "~": 12
+      }
+    },
+    {
+      "record_id": "119",
+      "subject_group": "119",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.86115,
+        "std_mv": 0.53549,
+        "ac_rms_gt05hz_mv": 0.50183,
+        "min_mv": -2.985,
+        "max_mv": 2.5
+      },
+      "n_annotations": 2094,
+      "symbol_counts": {
+        "+": 103,
+        "N": 1543,
+        "V": 444,
+        "~": 4
+      }
+    },
+    {
+      "record_id": "121",
+      "subject_group": "121",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.8097,
+        "std_mv": 0.30133,
+        "ac_rms_gt05hz_mv": 0.17322,
+        "min_mv": -4.45,
+        "max_mv": 1.4
+      },
+      "n_annotations": 1876,
+      "symbol_counts": {
+        "+": 1,
+        "A": 1,
+        "N": 1861,
+        "V": 1,
+        "~": 12
+      }
+    },
+    {
+      "record_id": "122",
+      "subject_group": "122",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.84364,
+        "std_mv": 0.36585,
+        "ac_rms_gt05hz_mv": 0.3551,
+        "min_mv": -2.2,
+        "max_mv": 1.25
+      },
+      "n_annotations": 2479,
+      "symbol_counts": {
+        "+": 1,
+        "N": 2476,
+        "|": 2
+      }
+    },
+    {
+      "record_id": "123",
+      "subject_group": "123",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V5"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.79646,
+        "std_mv": 0.29048,
+        "ac_rms_gt05hz_mv": 0.27656,
+        "min_mv": -3.095,
+        "max_mv": 2.06
+      },
+      "n_annotations": 1519,
+      "symbol_counts": {
+        "+": 1,
+        "N": 1515,
+        "V": 3
+      }
+    },
+    {
+      "record_id": "124",
+      "subject_group": "124",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V4"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.80816,
+        "std_mv": 0.46184,
+        "ac_rms_gt05hz_mv": 0.37581,
+        "min_mv": -3.605,
+        "max_mv": 2.595
+      },
+      "n_annotations": 1634,
+      "symbol_counts": {
+        "+": 13,
+        "A": 2,
+        "F": 5,
+        "J": 29,
+        "R": 1531,
+        "V": 47,
+        "j": 5,
+        "~": 2
+      }
+    },
+    {
+      "record_id": "200",
+      "subject_group": "200",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.10539,
+        "std_mv": 0.38012,
+        "ac_rms_gt05hz_mv": 0.36352,
+        "min_mv": -2.695,
+        "max_mv": 2.38
+      },
+      "n_annotations": 2792,
+      "symbol_counts": {
+        "+": 148,
+        "A": 30,
+        "F": 2,
+        "N": 1743,
+        "V": 826,
+        "~": 43
+      }
+    },
+    {
+      "record_id": "201",
+      "subject_group": "201_202",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.15994,
+        "std_mv": 0.19387,
+        "ac_rms_gt05hz_mv": 0.17421,
+        "min_mv": -1.315,
+        "max_mv": 2.045
+      },
+      "n_annotations": 2039,
+      "symbol_counts": {
+        "+": 35,
+        "A": 30,
+        "F": 2,
+        "J": 1,
+        "N": 1625,
+        "V": 198,
+        "a": 97,
+        "j": 10,
+        "x": 37,
+        "~": 4
+      }
+    },
+    {
+      "record_id": "202",
+      "subject_group": "201_202",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.16923,
+        "std_mv": 0.29752,
+        "ac_rms_gt05hz_mv": 0.27133,
+        "min_mv": -2.755,
+        "max_mv": 2.92
+      },
+      "n_annotations": 2146,
+      "symbol_counts": {
+        "+": 8,
+        "A": 36,
+        "F": 1,
+        "N": 2061,
+        "V": 19,
+        "a": 19,
+        "|": 2
+      }
+    },
+    {
+      "record_id": "203",
+      "subject_group": "203",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.16947,
+        "std_mv": 0.49549,
+        "ac_rms_gt05hz_mv": 0.41967,
+        "min_mv": -4.305,
+        "max_mv": 3.64
+      },
+      "n_annotations": 3108,
+      "symbol_counts": {
+        "+": 45,
+        "F": 1,
+        "N": 2529,
+        "Q": 4,
+        "V": 444,
+        "a": 2,
+        "|": 26,
+        "~": 57
+      }
+    },
+    {
+      "record_id": "205",
+      "subject_group": "205",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.30572,
+        "std_mv": 0.19678,
+        "ac_rms_gt05hz_mv": 0.18613,
+        "min_mv": -2.175,
+        "max_mv": 1.455
+      },
+      "n_annotations": 2672,
+      "symbol_counts": {
+        "+": 13,
+        "A": 3,
+        "F": 11,
+        "N": 2571,
+        "V": 71,
+        "|": 1,
+        "~": 2
+      }
+    },
+    {
+      "record_id": "207",
+      "subject_group": "207",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.17093,
+        "std_mv": 0.35415,
+        "ac_rms_gt05hz_mv": 0.29915,
+        "min_mv": -3.955,
+        "max_mv": 2.285
+      },
+      "n_annotations": 2385,
+      "symbol_counts": {
+        "!": 472,
+        "+": 24,
+        "A": 107,
+        "E": 105,
+        "L": 1457,
+        "R": 86,
+        "V": 105,
+        "[": 6,
+        "]": 6,
+        "|": 2,
+        "~": 15
+      }
+    },
+    {
+      "record_id": "208",
+      "subject_group": "208",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.16542,
+        "std_mv": 0.48233,
+        "ac_rms_gt05hz_mv": 0.42703,
+        "min_mv": -3.485,
+        "max_mv": 3.65
+      },
+      "n_annotations": 3040,
+      "symbol_counts": {
+        "+": 53,
+        "F": 373,
+        "N": 1586,
+        "Q": 2,
+        "S": 2,
+        "V": 992,
+        "|": 8,
+        "~": 24
+      }
+    },
+    {
+      "record_id": "209",
+      "subject_group": "209",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.16468,
+        "std_mv": 0.26811,
+        "ac_rms_gt05hz_mv": 0.23894,
+        "min_mv": -1.455,
+        "max_mv": 1.885
+      },
+      "n_annotations": 3052,
+      "symbol_counts": {
+        "+": 21,
+        "A": 383,
+        "N": 2621,
+        "V": 1,
+        "|": 7,
+        "~": 19
+      }
+    },
+    {
+      "record_id": "210",
+      "subject_group": "210",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.15676,
+        "std_mv": 0.26119,
+        "ac_rms_gt05hz_mv": 0.23765,
+        "min_mv": -1.62,
+        "max_mv": 3.32
+      },
+      "n_annotations": 2685,
+      "symbol_counts": {
+        "+": 17,
+        "E": 1,
+        "F": 10,
+        "N": 2423,
+        "V": 194,
+        "a": 22,
+        "|": 1,
+        "~": 17
+      }
+    },
+    {
+      "record_id": "212",
+      "subject_group": "212",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.15617,
+        "std_mv": 0.3313,
+        "ac_rms_gt05hz_mv": 0.2948,
+        "min_mv": -1.855,
+        "max_mv": 2.545
+      },
+      "n_annotations": 2763,
+      "symbol_counts": {
+        "+": 1,
+        "N": 923,
+        "R": 1825,
+        "|": 1,
+        "~": 13
+      }
+    },
+    {
+      "record_id": "213",
+      "subject_group": "213",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.22087,
+        "std_mv": 0.67124,
+        "ac_rms_gt05hz_mv": 0.62946,
+        "min_mv": -2.53,
+        "max_mv": 3.285
+      },
+      "n_annotations": 3294,
+      "symbol_counts": {
+        "+": 43,
+        "A": 25,
+        "F": 362,
+        "N": 2641,
+        "V": 220,
+        "a": 3
+      }
+    },
+    {
+      "record_id": "214",
+      "subject_group": "214",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.16115,
+        "std_mv": 0.47007,
+        "ac_rms_gt05hz_mv": 0.45871,
+        "min_mv": -2.73,
+        "max_mv": 2.8
+      },
+      "n_annotations": 2297,
+      "symbol_counts": {
+        "\"": 1,
+        "+": 25,
+        "F": 1,
+        "L": 2003,
+        "Q": 2,
+        "V": 256,
+        "|": 5,
+        "~": 4
+      }
+    },
+    {
+      "record_id": "215",
+      "subject_group": "215",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.15194,
+        "std_mv": 0.28203,
+        "ac_rms_gt05hz_mv": 0.27358,
+        "min_mv": -1.38,
+        "max_mv": 2.5
+      },
+      "n_annotations": 3400,
+      "symbol_counts": {
+        "\"": 2,
+        "+": 5,
+        "A": 3,
+        "F": 1,
+        "N": 3195,
+        "V": 164,
+        "~": 30
+      }
+    },
+    {
+      "record_id": "217",
+      "subject_group": "217",
+      "is_paced_excluded": true,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.16514,
+        "std_mv": 0.61595,
+        "ac_rms_gt05hz_mv": 0.57761,
+        "min_mv": -3.365,
+        "max_mv": 3.4
+      },
+      "n_annotations": 2280,
+      "symbol_counts": {
+        "+": 67,
+        "/": 1542,
+        "N": 244,
+        "V": 162,
+        "f": 260,
+        "|": 1,
+        "~": 4
+      }
+    },
+    {
+      "record_id": "219",
+      "subject_group": "219",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.58677,
+        "std_mv": 0.55129,
+        "ac_rms_gt05hz_mv": 0.43428,
+        "min_mv": -2.27,
+        "max_mv": 2.65
+      },
+      "n_annotations": 2312,
+      "symbol_counts": {
+        "\"": 4,
+        "+": 21,
+        "A": 7,
+        "F": 1,
+        "N": 2082,
+        "V": 64,
+        "x": 133
+      }
+    },
+    {
+      "record_id": "220",
+      "subject_group": "220",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.54044,
+        "std_mv": 0.31854,
+        "ac_rms_gt05hz_mv": 0.31265,
+        "min_mv": -2.125,
+        "max_mv": 1.915
+      },
+      "n_annotations": 2069,
+      "symbol_counts": {
+        "+": 17,
+        "A": 94,
+        "N": 1954,
+        "~": 4
+      }
+    },
+    {
+      "record_id": "221",
+      "subject_group": "221",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.16401,
+        "std_mv": 0.30078,
+        "ac_rms_gt05hz_mv": 0.28788,
+        "min_mv": -1.39,
+        "max_mv": 2.23
+      },
+      "n_annotations": 2462,
+      "symbol_counts": {
+        "+": 23,
+        "N": 2031,
+        "V": 396,
+        "~": 12
+      }
+    },
+    {
+      "record_id": "222",
+      "subject_group": "222",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.15653,
+        "std_mv": 0.18567,
+        "ac_rms_gt05hz_mv": 0.13279,
+        "min_mv": -1.12,
+        "max_mv": 1.605
+      },
+      "n_annotations": 2634,
+      "symbol_counts": {
+        "+": 136,
+        "A": 208,
+        "J": 1,
+        "N": 2062,
+        "j": 212,
+        "~": 15
+      }
+    },
+    {
+      "record_id": "223",
+      "subject_group": "223",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.51147,
+        "std_mv": 0.40701,
+        "ac_rms_gt05hz_mv": 0.38688,
+        "min_mv": -3.31,
+        "max_mv": 2.605
+      },
+      "n_annotations": 2643,
+      "symbol_counts": {
+        "+": 28,
+        "A": 72,
+        "F": 14,
+        "N": 2029,
+        "V": 473,
+        "a": 1,
+        "e": 16,
+        "~": 10
+      }
+    },
+    {
+      "record_id": "228",
+      "subject_group": "228",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.13843,
+        "std_mv": 0.34637,
+        "ac_rms_gt05hz_mv": 0.27683,
+        "min_mv": -2.375,
+        "max_mv": 2.89
+      },
+      "n_annotations": 2141,
+      "symbol_counts": {
+        "\"": 3,
+        "+": 41,
+        "A": 3,
+        "N": 1688,
+        "V": 362,
+        "|": 24,
+        "~": 20
+      }
+    },
+    {
+      "record_id": "230",
+      "subject_group": "230",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.16997,
+        "std_mv": 0.35459,
+        "ac_rms_gt05hz_mv": 0.33335,
+        "min_mv": -3.135,
+        "max_mv": 2.615
+      },
+      "n_annotations": 2466,
+      "symbol_counts": {
+        "+": 207,
+        "N": 2255,
+        "V": 1,
+        "|": 1,
+        "~": 2
+      }
+    },
+    {
+      "record_id": "231",
+      "subject_group": "231",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.15818,
+        "std_mv": 0.27196,
+        "ac_rms_gt05hz_mv": 0.25365,
+        "min_mv": -1.355,
+        "max_mv": 2.05
+      },
+      "n_annotations": 2011,
+      "symbol_counts": {
+        "\"": 427,
+        "+": 11,
+        "A": 1,
+        "N": 314,
+        "R": 1254,
+        "V": 2,
+        "x": 2
+      }
+    },
+    {
+      "record_id": "232",
+      "subject_group": "232",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.15139,
+        "std_mv": 0.16507,
+        "ac_rms_gt05hz_mv": 0.13722,
+        "min_mv": -1.12,
+        "max_mv": 1.2
+      },
+      "n_annotations": 1816,
+      "symbol_counts": {
+        "+": 1,
+        "A": 1382,
+        "R": 397,
+        "j": 1,
+        "~": 35
+      }
+    },
+    {
+      "record_id": "233",
+      "subject_group": "233",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.15372,
+        "std_mv": 0.54368,
+        "ac_rms_gt05hz_mv": 0.50826,
+        "min_mv": -2.985,
+        "max_mv": 2.955
+      },
+      "n_annotations": 3152,
+      "symbol_counts": {
+        "+": 71,
+        "A": 7,
+        "F": 11,
+        "N": 2230,
+        "V": 831,
+        "|": 2
+      }
+    },
+    {
+      "record_id": "234",
+      "subject_group": "234",
+      "is_paced_excluded": false,
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "MLII",
+        "V1"
+      ],
+      "mlii_idx": 0,
+      "mlii_stats": {
+        "mean_mv": -0.1608,
+        "std_mv": 0.33748,
+        "ac_rms_gt05hz_mv": 0.28625,
+        "min_mv": -2.615,
+        "max_mv": 2.86
+      },
+      "n_annotations": 2764,
+      "symbol_counts": {
+        "+": 3,
+        "J": 50,
+        "N": 2700,
+        "V": 3,
+        "~": 8
+      }
+    }
+  ],
+  "nstdb": {
+    "bw": {
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "noise1",
+        "noise2"
+      ],
+      "ch0_ch1_pearson_corr": -0.6893,
+      "channels": {
+        "ch0": {
+          "full_rms_mv": 0.4659,
+          "train_0_20m_rms_mv": 0.47328,
+          "test_20_30m_rms_mv": 0.4509,
+          "train_p95_abs_mv": 0.93,
+          "test_p95_abs_mv": 0.805,
+          "train_bandpower_frac": {
+            "lt_0.5hz": 0.9786,
+            "0.5_5hz": 0.0116,
+            "5_15hz": 0.0003,
+            "15_40hz": 0.0005,
+            "gt_40hz": 0.0005
+          },
+          "test_bandpower_frac": {
+            "lt_0.5hz": 0.9733,
+            "0.5_5hz": 0.0151,
+            "5_15hz": 0.0004,
+            "15_40hz": 0.0007,
+            "gt_40hz": 0.0006
+          }
+        },
+        "ch1": {
+          "full_rms_mv": 0.17821,
+          "train_0_20m_rms_mv": 0.18193,
+          "test_20_30m_rms_mv": 0.1706,
+          "train_p95_abs_mv": 0.38,
+          "test_p95_abs_mv": 0.36,
+          "train_bandpower_frac": {
+            "lt_0.5hz": 0.9803,
+            "0.5_5hz": 0.0111,
+            "5_15hz": 0.0006,
+            "15_40hz": 0.001,
+            "gt_40hz": 0.0015
+          },
+          "test_bandpower_frac": {
+            "lt_0.5hz": 0.9783,
+            "0.5_5hz": 0.0122,
+            "5_15hz": 0.0008,
+            "15_40hz": 0.0012,
+            "gt_40hz": 0.0017
+          }
+        }
+      }
+    },
+    "em": {
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "noise1",
+        "noise2"
+      ],
+      "ch0_ch1_pearson_corr": -0.436,
+      "channels": {
+        "ch0": {
+          "full_rms_mv": 0.73016,
+          "train_0_20m_rms_mv": 0.70159,
+          "test_20_30m_rms_mv": 0.78369,
+          "train_p95_abs_mv": 1.345,
+          "test_p95_abs_mv": 1.515,
+          "train_bandpower_frac": {
+            "lt_0.5hz": 0.4541,
+            "0.5_5hz": 0.4504,
+            "5_15hz": 0.0734,
+            "15_40hz": 0.006,
+            "gt_40hz": 0.0011
+          },
+          "test_bandpower_frac": {
+            "lt_0.5hz": 0.361,
+            "0.5_5hz": 0.5342,
+            "5_15hz": 0.0836,
+            "15_40hz": 0.0063,
+            "gt_40hz": 0.001
+          }
+        },
+        "ch1": {
+          "full_rms_mv": 0.20477,
+          "train_0_20m_rms_mv": 0.20778,
+          "test_20_30m_rms_mv": 0.19867,
+          "train_p95_abs_mv": 0.405,
+          "test_p95_abs_mv": 0.395,
+          "train_bandpower_frac": {
+            "lt_0.5hz": 0.8182,
+            "0.5_5hz": 0.1359,
+            "5_15hz": 0.027,
+            "15_40hz": 0.0074,
+            "gt_40hz": 0.0026
+          },
+          "test_bandpower_frac": {
+            "lt_0.5hz": 0.8143,
+            "0.5_5hz": 0.1271,
+            "5_15hz": 0.0372,
+            "15_40hz": 0.0095,
+            "gt_40hz": 0.0029
+          }
+        }
+      }
+    },
+    "ma": {
+      "fs": 360,
+      "n_samples": 650000,
+      "duration_min": 30.093,
+      "sig_name": [
+        "noise1",
+        "noise2"
+      ],
+      "ch0_ch1_pearson_corr": 0.1124,
+      "channels": {
+        "ch0": {
+          "full_rms_mv": 0.19268,
+          "train_0_20m_rms_mv": 0.17547,
+          "test_20_30m_rms_mv": 0.2229,
+          "train_p95_abs_mv": 0.355,
+          "test_p95_abs_mv": 0.45,
+          "train_bandpower_frac": {
+            "lt_0.5hz": 0.7439,
+            "0.5_5hz": 0.0964,
+            "5_15hz": 0.015,
+            "15_40hz": 0.0901,
+            "gt_40hz": 0.0202
+          },
+          "test_bandpower_frac": {
+            "lt_0.5hz": 0.7225,
+            "0.5_5hz": 0.1587,
+            "5_15hz": 0.0083,
+            "15_40hz": 0.0495,
+            "gt_40hz": 0.0104
+          }
+        },
+        "ch1": {
+          "full_rms_mv": 0.19211,
+          "train_0_20m_rms_mv": 0.16924,
+          "test_20_30m_rms_mv": 0.23083,
+          "train_p95_abs_mv": 0.34,
+          "test_p95_abs_mv": 0.5,
+          "train_bandpower_frac": {
+            "lt_0.5hz": 0.6781,
+            "0.5_5hz": 0.0613,
+            "5_15hz": 0.0292,
+            "15_40hz": 0.1574,
+            "gt_40hz": 0.0541
+          },
+          "test_bandpower_frac": {
+            "lt_0.5hz": 0.856,
+            "0.5_5hz": 0.03,
+            "5_15hz": 0.011,
+            "15_40hz": 0.0682,
+            "gt_40hz": 0.024
+          }
+        }
+      }
+    }
+  }
+}

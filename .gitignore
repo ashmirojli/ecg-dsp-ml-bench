@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets (downloaded via scripts/download_data.py)
+data/raw/
+data/processed/
+
+# Large model checkpoints & Kaggle scratch
+*.pt
+*.pth
+*.onnx
+results/**/*.pt
+results/**/*.pth
+results/**/*.npz
+phase3_results.zip
+
+# Keep lightweight audit / benchmark summaries & plots tracked if desired
+!results/phase0_audit/*.json
+!results/phase0_audit/*.md
+!results/phase0_audit/*.png
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

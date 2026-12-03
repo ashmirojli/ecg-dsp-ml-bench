@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecg-dsp-ml-benchmark"
+version = "0.1.0"
+description = "ECG Adaptive Noise Cancellation, Quality Gating, and Causal Neural Beat Estimation Benchmark"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["dsp*", "sqi*", "models*", "eval*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore:rdrecord is deprecated:DeprecationWarning", "ignore:rdann is deprecated:DeprecationWarning"]

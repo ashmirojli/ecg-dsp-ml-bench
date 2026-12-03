@@ -1,0 +1,152 @@
+# Frozen Experimental Contract — Phase 1
+# ECG Noise Cancellation, Quality Gating, and Heart-Rate Estimation Benchmark
+
+seed: 42
+
+data:
+  fs: 360
+  lead_name: "MLII"
+  paced_excluded_records: ["102", "104", "107", "217"]
+  mitdb_records:
+    - "100"
+    - "101"
+    - "103"
+    - "105"
+    - "106"
+    - "108"
+    - "109"
+    - "111"
+    - "112"
+    - "113"
+    - "114"
+    - "115"
+    - "116"
+    - "117"
+    - "118"
+    - "119"
+    - "121"
+    - "122"
+    - "123"
+    - "124"
+    - "200"
+    - "201"
+    - "202"
+    - "203"
+    - "205"
+    - "207"
+    - "208"
+    - "209"
+    - "210"
+    - "212"
+    - "213"
+    - "214"
+    - "215"
+    - "219"
+    - "220"
+    - "221"
+    - "222"
+    - "223"
+    - "228"
+    - "230"
+    - "231"
+    - "232"
+    - "233"
+    - "234"
+  subject_groups:
+    "201": "201_202"
+    "202": "201_202"
+  # Verified across all 44 retained mitdb records in Phase 0 audit
+  valid_beat_symbols:
+    - "N"
+    - "L"
+    - "R"
+    - "V"
+    - "A"
+    - "F"
+    - "j"
+    - "a"
+    - "E"
+    - "J"
+    - "e"
+    - "Q"
+    - "S"
+  non_beat_markers: ["+", "~", "!", "\"", "x", "|", "[", "]"]
+  noise_channel: 0
+  noise_split_minutes: 20.0  # [0, 20) min -> train/val; [20, 30+) min -> held-out test
+
+splits:
+  n_folds: 5
+  val_subjects_per_fold: 4  # Carved deterministically from training fold subjects
+  vertical_slice:
+    train_records: ["100", "101", "106"]
+    test_records: ["114"]  # Tests swapped MLII on ch 1 + non-N beats
+
+windowing:
+  window_sec: 10.0
+  stride_sec: 5.0
+  anc_warmup_sec: 2.0
+
+corruption:
+  snr_db_levels: [12, 6, 0, -6]
+  primary_noise: "em"
+  combined_noise_weights:
+    em: 0.50
+    ma: 0.30
+    bw: 0.20
+  ac_highpass_hz: 0.5
+  coupling_filter_taps: 16
+  ref_noise_snr_db: 20.0
+  stress_conditions:
+    path_shift:
+      enabled: false
+      shift_fraction: 0.5
+    nonlinearity:
+      enabled: false
+      kind: "tanh"
+      drive: 1.5
+    ref_leakage:
+      enabled: false
+      alpha: 0.05
+
+stage1_anc:
+  filter_order: 32
+  lms:
+    mu: 0.001
+  nlms:
+    mu: 0.01
+    eps: 1.0e-6
+  rls:
+    lam: 0.999
+    p_init_diag: 10.0
+    max_weight_norm: 20.0
+
+stage2_sqi:
+  bad_hr_mae_bpm_gt: 5.0
+  bad_beat_f1_lt: 0.90
+  classifiers: ["logreg", "lightgbm"]
+  target_tolerance_ms: 50.0
+
+stage3_nn:
+  target_sigma_ms: 30.0
+  peak_threshold: 0.35
+  min_peak_distance_ms: 200.0
+  tcn:
+    channels: [32, 32, 32, 32, 32]
+    kernel_size: 7
+    dilations: [1, 2, 4, 8, 16]
+    dropout: 0.1
+  cnn_baseline:
+    channels: [32, 32, 32, 32, 32]
+    kernel_size: 7
+    dropout: 0.1
+  training:
+    batch_size: 32
+    epochs: 15
+    lr: 1.0e-3
+    weight_decay: 1.0e-4
+    early_stopping_patience: 4
+
+evaluation:
+  tolerances_ms: [50.0, 75.0]
+  bootstrap_resamples: 1000
+  min_peak_distance_ms: 200.0
