@@ -25,6 +25,8 @@ data/processed/
 results/**/*.pt
 results/**/*.pth
 results/**/*.npz
+results/phase3_benchmark/checkpoints/
+results/phase3_benchmark/partial_results.json
 phase3_results.zip
 
 # Keep lightweight audit / benchmark summaries & plots tracked if desired

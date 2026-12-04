@@ -125,14 +125,14 @@ def plot_stress_comparison(
     systems = ["System_1_DSP_Raw", "System_2_DSP_RLS", "System_3a_ML_1ch", "System_3b_ML_2ch", "System_4_Hybrid_RLS_TCN"]
     snrs = sorted({float(r["snr_db"]) for r in stress_rows}, reverse=True)
 
-    fig, axes = plt.subplots(1, len(snrs), figsize=(6.2 * len(snrs), 5), constrained_layout=True)
+    fig, axes = plt.subplots(1, len(snrs), figsize=(6.4 * len(snrs), 5.4), constrained_layout=True)
     if len(snrs) == 1:
         axes = [axes]
 
     x = np.arange(len(conditions))
     width = 0.15
 
-    for ax, snr in zip(axes, snrs):
+    for ax_i, (ax, snr) in enumerate(zip(axes, snrs)):
         for s_idx, sys_name in enumerate(systems):
             vals = []
             for cond in conditions:
@@ -150,7 +150,9 @@ def plot_stress_comparison(
         ax.set_ylabel("Beat F1 (±50 ms)")
         ax.set_title(f"Stress Tests at SNR = {snr:.0f} dB (em)")
         ax.grid(True, axis="y", alpha=0.3)
-        ax.legend(fontsize=7.5)
+
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="outside lower center", ncol=5, fontsize=8.5, frameon=True)
 
     fig.savefig(out_path, dpi=160)
     plt.close(fig)
@@ -167,7 +169,13 @@ def plot_compute_pareto(
     if not sub or not compute_profile:
         return
 
-    fig, axes = plt.subplots(1, 2, figsize=(12, 4.8), constrained_layout=True)
+    offsets = {
+        "System_4_Hybrid_RLS_TCN": (-95, 6),
+        "System_3b_ML_2ch": (-118, -6),
+        "Ablation_Hybrid_RLS_CNN": (-115, -14),
+        "System_3a_ML_1ch": (-95, -12),
+    }
+    fig, axes = plt.subplots(1, 2, figsize=(12.6, 5.0), constrained_layout=True)
     for ax, target_snr in zip(axes, [0.0, -6.0]):
         for sys_name, prof in compute_profile.items():
             vals = [r["f1_50ms"] for r in sub if r["system"] == sys_name and float(r["snr_db"]) == target_snr]
@@ -176,14 +184,16 @@ def plot_compute_pareto(
             macs_s = prof["macs_per_sec"]
             mean_f1 = float(np.mean(vals))
             ax.scatter(macs_s, mean_f1, s=90)
+            dx, dy = offsets.get(sys_name, (6, 4))
             ax.annotate(
                 SYSTEM_LABELS.get(sys_name, sys_name),
                 (macs_s, mean_f1),
                 textcoords="offset points",
-                xytext=(6, 4),
+                xytext=(dx, dy),
                 fontsize=7.5,
             )
         ax.set_xscale("log")
+        ax.set_xlim(4e3, 6e7)
         ax.set_xlabel("Compute Cost (MACs / second at 360 Hz, log scale)")
         ax.set_ylabel("Mean Beat F1 (±50 ms)")
         ax.set_title(f"Compute vs. Accuracy Pareto ({noise_mode.upper()}, {target_snr:.0f} dB)")
