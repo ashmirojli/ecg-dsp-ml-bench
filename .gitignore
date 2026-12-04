@@ -39,3 +39,6 @@ phase3_results.zip
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local planning spec (kept locally, not tracked on GitHub)
+PROJECT_SPEC.md
